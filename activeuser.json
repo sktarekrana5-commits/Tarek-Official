@@ -424,5 +424,12 @@
         "password": "Belal770",
         "expirydate": "08-12-2026",
         "Allowoffline": false
+    },
+    {
+        "device_id": "0cc064bbf77c1092",
+        "username": "Bipul350",
+        "password": "Pavel2001",
+        "expirydate": "18-12-2026",
+        "Allowoffline": false
     }
 ]
