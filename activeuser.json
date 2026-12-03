@@ -431,5 +431,12 @@
         "password": "Pavel2001",
         "expirydate": "18-12-2026",
         "Allowoffline": false
+    },
+    {
+        "device_id": "3478732c61b25908",
+        "username": "Evan690",
+        "password": "Evan690",
+        "expirydate": "03-06-2027",
+        "Allowoffline": false
     }
 ]
